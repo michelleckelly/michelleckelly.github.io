@@ -25,18 +25,8 @@
 /* Profile name */
 
 .profile .profile_inner h1 {
-    font-size: 26px;
-    font-weight: 600;
-    margin: 0 0 12px 0;
-    padding: 0;
-    letter-spacing: -0.02em;
-    color: var(--primary);
-}
-
-.profile .profile_inner > span {
-    display: block;
-    color: var(--primary);
-    margin-bottom: 16px;
+    font-size: 2.5rem;
+    margin-top: 8px;
 }
 
 /* Horizontal lines */
