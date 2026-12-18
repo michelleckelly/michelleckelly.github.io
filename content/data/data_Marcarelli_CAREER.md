@@ -1,11 +1,10 @@
 ---
 title: "Nitrogen fixation (acetylene reduction) and denitrification (acetylene block) data from streams across ecoclimatic domains in the United States, 2017-2019" 
 date: 2026-02-10
-author: ["Michelle Catherine Kelly", "Erin K. Eberhard", "Amy M. Marcarelli", "Kevin C. Nevorski", "Stephen Techtmann"]
-description: "."
-summary: "."
-showToc: true
-disableAnchoredHeadings: false
+author: ["Kelly, Eberhard, Marcarelli, Nevorski, Techtmann"]
+description: "[Link to dataset](https://doi.org/10.6073/pasta/32aa26ea72bf868c44b77b55eee7da63)"
+showToc: false
+disableAnchoredHeadings: true
 
 ---
 
@@ -15,14 +14,12 @@ We conducted a cross-ecoregion study to test the hypothesis that N-fixation and 
 
 ---
 
-## View dataset
+## Dataset citation
 
-+ [Data available from the Environmental Data Initiative](https://doi.org/10.6073/pasta/32aa26ea72bf868c44b77b55eee7da63)
+Marcarelli, A.M., E.K. Eberhard, M.C. Kelly, K.C. Nevorski, and S. Techtmann. 2026. Nitrogen fixation (acetylene reduction) and denitrification (acetylene block) data from streams across ecoclimatic domains in the United States, 2017-2019 ver 3. Environmental Data Initiative. https://doi.org/10.6073/pasta/32aa26ea72bf868c44b77b55eee7da63
 
 ---
 
-## Citation
+## Companion paper
 
-Marcarelli, A.M., E.K. Eberhard, M.C. Kelly, K.C. Nevorski, and S. Techtmann. 2026. Nitrogen fixation (acetylene reduction) and denitrification (acetylene block) data from streams across ecoclimatic domains in the United States, 2017-2019 ver 3. Environmental Data Initiative. https://doi.org/10.6073/pasta/32aa26ea72bf868c44b77b55eee7da63 (Accessed YYYY-MM-DD).
-
-
+Marcarelli, A., Eberhard, E., Kelly, M., Nevorski, K. (In revision for Limnology and Oceanography: Letters). Co-occurrence of nitrogen fixation and denitrification in North American streams.

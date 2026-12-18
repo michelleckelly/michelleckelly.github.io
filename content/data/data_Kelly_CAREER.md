@@ -1,14 +1,10 @@
 ---
 title: "Stream metabolism (gross primary production, ecosystem respiration, reaeration) parameters and modeled rates from streams across ecoclimatic domains in the United States, 2017-2019" 
 date: 2026-08-20
-author: ["Michelle Catherine Kelly","Amy M. Marcarelli"]
-description: "."
-summary: "."
-editPost:
-    URL: "https://doi.org/10.6073/pasta/709ac4a4a4fe6217e8e806ba1693df29"
-    Text: "Dataset on Environmental Data Initiative Repository"
-showToc: true
-disableAnchoredHeadings: false
+author: ["Kelly, Marcarelli"]
+description: "[Link to dataset](https://doi.org/10.6073/pasta/709ac4a4a4fe6217e8e806ba1693df29)"
+showToc: false
+disableAnchoredHeadings: true
 
 ---
 
@@ -18,14 +14,12 @@ We modeled ecosystem metabolism in streams and rivers across a range of reactive
 
 ---
 
-## View dataset
+## Dataset citation
 
-+ [Data available from the Environmental Data Initiative](https://doi.org/10.6073/pasta/709ac4a4a4fe6217e8e806ba1693df29)
+Kelly, M.C. and A.M. Marcarelli. 2026. Stream metabolism (gross primary production, ecosystem respiration, reaeration) parameters and modeled rates from streams across ecoclimatic domains in the United States, 2017-2019 ver 1. Environmental Data Initiative. https://doi.org/10.6073/pasta/709ac4a4a4fe6217e8e806ba1693df29
 
 ---
 
-## Citation
+## Companion paper
 
-Kelly, M.C. and A.M. Marcarelli. 2026. Stream metabolism (gross primary production, ecosystem respiration, reaeration) parameters and modeled rates from streams across ecoclimatic domains in the United States, 2017-2019 ver 1. Environmental Data Initiative. https://doi.org/10.6073/pasta/709ac4a4a4fe6217e8e806ba1693df29 (Accessed YYYY-MM-DD).
-
-
+Kelly, M., Brown, L., Marcarelli, A. (In revision). Ecosystem respiration does not promote denitrification in streams: Insights gained from supervised machine learning.

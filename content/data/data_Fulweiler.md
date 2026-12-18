@@ -1,11 +1,10 @@
 ---
 title: "Global dataset of nitrogen fixation rates across inland and coastal waters based on a coordinated synthesis effort" 
 date: 2025-01-10
-author: ["Fulweiler, Robinson W.", "Berberich, Megan E", "Rinehart, Shelby A", "Taylor, Jason M", "Kelly, Michelle Catherine", "Ray, Nicholas E", "Oczkowski, Autumn", "Benavides, Mar", "Church, Matthew J", "Loeks, Brianna", "Newell, Silvia", "Olofsson, Malin", "Oppong, Jimmy Clifford", "Roley, Sarah S", "Vizza, Carmella", "Wilson, Samuel T", "Scott, J Thad", "Marcarelli, Amy M"]
-description: "."
-summary: "."
-showToc: true
-disableAnchoredHeadings: false
+author: ["Fulweiler, Berberich, Rinehart, Taylor, Kelly, Ray, Oczkowski, Benavides, Church, Loeks, Newell, Olofsson, Oppong, Roley, Vizza, Wilson, Scott, Marcarelli"]
+description: "[Link to dataset](https://doi.org/10.6073/pasta/333f651ca721da657d5fd0c393d26cf8)"
+showToc: false
+disableAnchoredHeadings: true
 
 ---
 
@@ -15,19 +14,13 @@ Biological nitrogen fixation converts inert di-nitrogen gas into bioavailable ni
 
 ---
 
-## View dataset
-
-+ [Data available from the Environmental Data Initiative](https://doi.org/10.6073/pasta/333f651ca721da657d5fd0c393d26cf8)
-
----
-
-## Dataset Citation
+## Dataset citation
 
 Fulweiler, R.W., M.E. Berberich, S.A. Rinehart, J.M. Taylor, M.C. Kelly, N.E. Ray, A. Oczkowski, M. Benavides, M.J. Church, B. Loeks, S. Newell, M. Olofsson, J. Oppong, S.S. Roley, C. Vizza, S.T. Wilson, J.T. Scott, and A.M. Marcarelli. 2025. Global dataset of nitrogen fixation rates across inland and coastal waters based on a coordinated synthesis effort ver 2. Environmental Data Initiative. https://doi.org/10.6073/pasta/333f651ca721da657d5fd0c393d26cf8 (Accessed YYYY-MM-DD).
 
 ---
 
-## Companion Papers
+## Companion papers
 
 R.W. Fulweiler, A.H. Geisser, A.M. Marcarelli, A. Oczkowski, B. Loeks, C. Vizza, C.R. Mahoney, J.T. Scott, J.M. Taylor, J.C. Oppong, M. Olofsson, M. Benavides, M.J. Church, M.E. Berberich, M.C. Kelly, N.E. Ray, P.M. Groffman, S.T. Wilson, S.S. Roley, S.J. Balint, S.A. Rinehart, S.E. Newell. (2025). A global dataset of nitrogen fixation rates across inland and coastal waters (10.1002/lol2.10459), Limnology and Oceanography Letters.
 

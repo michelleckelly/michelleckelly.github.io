@@ -1,14 +1,10 @@
 ---
 title: "Metabolism and decomposition rates from 5 Lake Superior Tributaries, 2018-2019" 
 date: 2023-04-07
-author: ["Renn C. Schipper", "Michelle Catherine Kelly","Amy M. Marcarelli"]
-description: "."
-summary: "."
-editPost:
-    URL: "https://doi.org/10.6073/pasta/709ac4a4a4fe6217e8e806ba1693df29"
-    Text: "Dataset on Environmental Data Initiative Repository"
-showToc: true
-disableAnchoredHeadings: false
+author: ["Schipper, Kelly, Marcarelli"]
+description: "[Link to dataset](https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873)"
+showToc: false
+disableAnchoredHeadings: true
 
 ---
 
@@ -18,15 +14,9 @@ Ecosystem respiration (ER), and decomposition are fundamental processes driving 
 
 ---
 
-## View dataset
+## Dataset citation
 
-+ [Data available from the Environmental Data Initiative](https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873)
-
----
-
-## Citation
-
-Schipper, R.C., M.C. Kelly, and A.M. Marcarelli. 2023. Metabolism and decomposition rates from 5 Lake Superior Tributaries, 2018-2019 ver 1. Environmental Data Initiative. https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873 (Accessed YYYY-MM-DD).
+Schipper, R.C., M.C. Kelly, and A.M. Marcarelli. 2023. Metabolism and decomposition rates from 5 Lake Superior Tributaries, 2018-2019 ver 1. Environmental Data Initiative. https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873
 
 ---
 

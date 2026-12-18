@@ -1,11 +1,10 @@
 ---
-title: " C Concentrations and Characterization Data from DOM Incubation Assay Experiments" 
+title: "C Concentrations and Characterization Data from DOM Incubation Assay Experiments" 
 date: 2025-04-29
-author: ["Michelle Catherine Kelly", "Isaac Bigcraft", "Prajakta Paresh Kokate", "Laura E. Brown", "Evan Kane", "Stephen Techtmann", "Amy M. Marcarelli"]
-description: "."
-summary: "."
-showToc: true
-disableAnchoredHeadings: false
+author: ["Kelly, Bigcraft, Kokate, Brown, Kane, Techtmann, Marcarelli"]
+description: "[Link to dataset](https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6)"
+showToc: false
+disableAnchoredHeadings: true
 
 ---
 
@@ -15,19 +14,13 @@ This dataset includes (1) original data from a dissolved organic carbon (DOC) in
 
 ---
 
-## View dataset
+## Dataset citation
 
-+ [Data available from the Environmental Data Initiative](https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6)
-
----
-
-## Dataset Citation
-
-Kelly, M.C., I. Bigcraft, P.P. Kokate, L.E. Brown, E. Kane, S. Techtmann, and A. Marcarelli. 2025. C Concentrations and Characterization Data from DOM Incubation Assay Experiments ver 2. Environmental Data Initiative. https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6 (Accessed YYYY-MM-DD).
+Kelly, M.C., I. Bigcraft, P.P. Kokate, L.E. Brown, E. Kane, S. Techtmann, and A. Marcarelli. 2025. C Concentrations and Characterization Data from DOM Incubation Assay Experiments ver 2. Environmental Data Initiative. https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6
 
 ---
 
-## Companion Paper
+## Companion paper
 
 Kelly, M., Bigcraft, I., Paresh Kokate, P., Brown, L., Kane, E., Techtmann, S., Vick-Majors, T., Marcarelli, A. (2025). Incubation assay metrics describe different aspects of dissolved carbon degradation. Limnology and Oceanography Methods. [https://doi.org/10.1002/lom3.10712](https://doi.org/10.1002/lom3.10712)
 
