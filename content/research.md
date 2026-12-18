@@ -1,11 +1,42 @@
----
+***
 title: "Research"
----
+***
 
-## Current projects 
+## Current Research
 
-...
+### Spatial and Temporal Patterns in Benthic Gas, Nutrient, Carbon, and Trace Metal Fluxes from Near-Shore Habitats in the Northeastern United States
 
-## Publications
+### Modeling N[2] Fixation and Denitrification in Streams from Open-Channel Diel N[2] Gas Concentrations 
 
-Please see my [Google Scholar](https://scholar.google.com/citations?user=CjSAgh4AAAAJ) or [CV](https://michelleckelly.github.io/Kelly_Michelle_CV_github.pdf) for a complete list of publications. 
+## Peer-reviewed Publications
+
+Schipper, R., **Kelly, M.**, Marcarelli, A. (2026). Drivers of metabolism and decomposition in forested Lake Superior tributary streams. Hydrobiologia.
+  * [PDF](Schipper-2026.pdf)
+  * [Dataset on EDI](https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873)
+
+**Kelly, M.**, Bigcraft, I., Paresh Kokate, P., Brown, L., Kane, E., Techtmann, S., Vick*Majors, T., Marcarelli, A. (2025). Incubation assay metrics describe different aspects of dissolved carbon degradation. Limnology and Oceanography Methods. 
+  * [PDF](Kelly-2025.pdf)
+  * [Dataset on EDI](https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6)
+  * [Analysis code on GitHub](https://github.com/michelleckelly/DOM-degradation)
+
+Tassone, S., **Kelly, M.**, Beidler, O., Pace, M., Marcarelli, A. (2025). Impacts of Riverine Heatwaves on Rates of Ecosystem Metabolism in the United States. Limnology and Oceanography Letters, 10(4), 464*472.  https://doi.org/10.1002/lol2.70014
+  * [PDF](Tassone-2025.pdf)
+  * [Code and dataset on GitHub](https://github.com/spencer-tassone/HeatwaveMetabolism)
+
+Fulweiler, R., Reinhart, S., Taylor, J., **Kelly, M.**, Berberich, M., Ray, N., Oczkowski, A., Balint, S., Benavides, M., Church, M., Loeks, B., Newell, S., Olofsson, M., Oppong, J., Roley, S., Vizza, C., Wilson, S., Chowdhury, S., Groffman, P., Scott, J., Marcarelli, A. (2025). Global importance of nitrogen fixation across inland and coastal waters. Science, 388, 1205*1209. https://doi.org/10.1126/science.adt1511 
+  * [PDF](Fulweiler-2025-Sci.pdf)
+  * [Dataset on EDI](https://doi.org/10.6073/pasta/333f651ca721da657d5fd0c393d26cf8)
+
+Fulweiler, R., Berberich, M., Reinhart, S., Taylor, J., **Kelly, M.**, Ray, N., Oczkowski, A., Balint, S., Geisser, A., Mahoney, C., S., Benavides, M., Church, M., Loeks, B., Newell, S., Olofsson, M., Oppong, J., Roley, S., Vizza, C., Wilson, S., Groffman, P., Scott, J., Marcarelli, A. (2025). A global dataset of nitrogen fixation rates across inland and coastal waters. Limnology and Oceanography Letters, 10(3), 412*429. https://doi.org/10.1002/lol2.10459 
+  * [PDF](Fulweiler-2025-LO.pdf)
+  * [Dataset on EDI](https://doi.org/10.6073/pasta/333f651ca721da657d5fd0c393d26cf8)
+
+Zarnaghsh, A., **Kelly, M.**, Burgin, A. and Husic, A. (2024). Revealing nitrate uptake and dispersion dynamics using high*frequency sensors and two*dimensional modeling in a large river system. Advances in Water Resources, p.104693. https://doi.org/10.1016/j.advwatres.2024.104693 
+  * [PDF](Zarnaghsh.pdf)
+
+**Kelly, M.**, Zeglin, L., Husic, A., Burgin, A. (2021). High supply, high demand: A fertilizer waste release impacts nitrate uptake and metabolism in a large river. Journal of Geophysical Research: Biogeosciences, 126, e2021JG006469. https://doi.org/10.1029/2021JG006469 
+  * [PDF](Kelly-2021.pdf)
+  * [Code and dataset on GitHub](https://github.com/michelleckelly/KAWN_SensorDataAnalysis_MCK)
+
+Dodds, W., Panday, A., Jumpponen, A., Burgin, A., Klompen, A., Sikes, B., Delavaux, C., Hauser, E., Augsto, F., Bever, J., Connell, K., Zeglin, L., Kirk, M., **Kelly, M.**, Greer, M., Masigol, M., Fattahi, N., Barua, N., Hansen, P., Sullivan, P., Ramos, R., Billings, S., Michaels, T., Platt, T. (2020). Connections and feedback: aquatic, plant, and soil microbiomes in heterogeneous and changing environments. Bioscience, 70(7), 548*562. https://doi.org/10.1093/biosci/biaa046
+  * [PDF](Dodds.pdf)
