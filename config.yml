@@ -12,20 +12,20 @@ taxonomies:
 
 menu:
     main:
-        - name: Papers
-          url: papers/
+        - name: Home
+          url: /
           weight: 1
-        - name: Data
-          url: data/
+        - name: Research
+          url: research/
           weight: 2
+        - name: Datasets
+          url: data/
+          weight: 3
         - name: Software
           url: software/
-          weight: 3
-        - name: News
-          url: news/
           weight: 4
-        - name: Extra
-          url: extra/
+        - name: CV
+          url: Kelly_Michelle_CV_github.pdf
           weight: 5
 
 params:
@@ -40,11 +40,10 @@ params:
     ShowReadingTime: false
     disableSpecial1stPost: true
     disableAnchoredHeadings: true
-    ShowPostNavLinks: false
+    ShowPostNavLinks: true
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: [papers, data, software, news]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -60,20 +59,16 @@ params:
           imageWidth: 160
           imageHeight: 160
           buttons:
-            - name: Papers
-              url: papers/
-            - name: Data
+            - name: Research
+              url: research/
+            - name: Datasets
               url: data/
             - name: Software
               url: software/
-            - name: News
-              url: news/
-            - name: Extra
-              url: extra/
+            - name: CV
+              url: Kelly_Michelle_CV_github.pdf
 
     socialIcons:
-        - name: CV
-          url: Kelly_Michelle_CV_github.pdf
         - name: Email
           url: mailto:mckell@bu.edu
         - name: Google Scholar
@@ -99,8 +94,7 @@ markup:
             unsafe: true
     highlight:
         guessSyntax: true
-        noClasses: false
-        style: xcode 
+        style: autumn
     tableOfContents:
         endLevel: 2
         ordered: false
