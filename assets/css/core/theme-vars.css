@@ -18,7 +18,7 @@
     --code-bg: rgb(245, 245, 245); /*areas*/
     --code-block-bg: var(--code-bg);
     --border: rgb(230, 230, 230); /*borders*/
-    --darkcolor: #6a7ba2; /*links*/
+    --darkcolor: #FCBF31; /*links*/
     --lightcolor: #cbd1de; /*hover*/
     --archive: rgb(200, 200, 200); /*lines in tables*/
     --semibold: 500;

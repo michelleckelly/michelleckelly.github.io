@@ -44,31 +44,45 @@
 
 .profile img {
     border-radius: 50%;
-    border: 1px solid var(--tertiary);
+    border: 0px solid var(--tertiary);
 }
 
-/* Profile buttons */
+/* Profile buttons, plain text links */
 
 .buttons {
+    display: flex;
     flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin-top: 4px;
 }
 
 .button {
-    background: var(--entry);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    margin: 6px 12px 6px 0px;
-    padding: 10px;
-    transition: all 0.15s ease-in-out;
+    background: none;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
 }
 
 .button-inner {
-    padding: 0 8px;
+    padding: 0;
+    font-size: var(--homesize);
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 2px;
 }
 
-.button:hover {
-    background: var(--lightcolor);
-    border: 1px solid var(--darkcolor);
+.button:hover .button-inner {
+    opacity: 0.75;
+}
+
+/* Separator between buttons */
+.button + .button::before {
+    content: "·";
+    color: var(--secondary);
+    padding: 0 8px;
+    font-weight: 300;
 }
 
 /* Paper buttons */
