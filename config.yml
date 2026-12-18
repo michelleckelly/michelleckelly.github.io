@@ -44,7 +44,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: [books, courses, papers, data]
+    MainSections: [papers, data, software, news]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -64,16 +64,12 @@ params:
               url: papers/
             - name: Data
               url: data/
-            - name: Books
-              url: books/
-            - name: Courses
-              url: courses/
-            - name: Tags
-              url: tags/
-            - name: Archive
-              url: archive/
-            - name: Blog
-              url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
+            - name: Software
+              url: software/
+            - name: News
+              url: news/
+            - name: Extra
+              url: extra/
 
     socialIcons:
         - name: CV
