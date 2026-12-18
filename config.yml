@@ -85,8 +85,6 @@ params:
         hiddenInSingle: true
     label:
       text: Michelle Catherine Kelly
-      icon: favicon.ico
-      iconHeight: 18
 
 markup:
     goldmark:
