@@ -66,8 +66,8 @@
 }
 
 .social-icons a svg {
-    height: 30px;
-    width: 30px;
+    height: 20px;
+    width: 20px;
     display: block;
 }
 
@@ -92,7 +92,7 @@
 }
 
 .button-inner {
-    padding: 0 8px;
+    padding: 0;
     font-size: var(--homesize);
     color: var(--accent);
     font-weight: 500;

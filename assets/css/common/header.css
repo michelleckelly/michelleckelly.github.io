@@ -96,7 +96,7 @@ body:not(.dark) #sun {
 }
 
 #menu .active {
-    color: var(--primary);
+    color: var(--accent);
     font-weight: 500;
     border-bottom: none;
 }
