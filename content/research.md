@@ -1,13 +1,3 @@
-## Current Research
-
-### Spatial and Temporal Patterns in Benthic Gas, Nutrient, Carbon, and Trace Metal Fluxes from Near-Shore Habitats in the Northeastern United States
-
-...
-
-### Modeling N[2] Fixation and Denitrification in Streams from Open-Channel Diel N[2] Gas Concentrations 
-
-...
-
 ## Peer-reviewed Publications
 
 Schipper, R., **Kelly, M.**, Marcarelli, A. (2026). [Drivers of metabolism and decomposition in forested Lake Superior tributary streams](https://doi.org/10.1007/s10750-025-05913-2). *Hydrobiologia*. [[PDF]](Schipper-2026.pdf) [[Dataset]](https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873)
