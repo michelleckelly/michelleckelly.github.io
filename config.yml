@@ -68,8 +68,6 @@ params:
               url: teaching/
             - name: About Me
               url: about-me/
-            - name: Datasets
-              url: data/
             - name: Software
               url: software/
             - name: CV
