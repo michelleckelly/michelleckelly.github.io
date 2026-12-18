@@ -39,17 +39,24 @@
     border: 0;
 }
 
+/* Profile picture */
+
+.profile img {
+    border-radius: 50%;
+    border: 1px solid var(--theme);
+}
+
 /* Social icons — compact row */
 .social-icons {
-    padding: 10px 8px;
-    margin: 6px 12px 6px 0px;
+    padding: 0 0 12px;
+    gap: 12px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
 }
 
 .social-icons a {
-    color: var(--secondary);
+    color: var(--primary);
     text-decoration: none;
     transition: color 0.15s;
 }

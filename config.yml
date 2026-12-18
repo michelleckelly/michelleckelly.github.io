@@ -54,7 +54,7 @@ params:
     profileMode:
           enabled: true
           title: Michelle Catherine Kelly, PhD
-          subtitle: "I am a biogeochemist and ecosystem ecologist with a background in data science, and I research nutrient, carbon, and oxygen cycling in aquatic ecosystems. \nI'm currently a Postdoctoral Associate in the Department of Earth & Environment at Boston University."
+          subtitle: "I am a biogeochemist and ecosystem ecologist with a background in data science, and I research nutrient, carbon, and oxygen cycling in aquatic ecosystems. \n\nI'm currently a Postdoctoral Associate in the Department of Earth & Environment at Boston University."
           imageUrl: IMG_E0780_git.png
           imageWidth: 160
           imageHeight: 160
