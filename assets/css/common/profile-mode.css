@@ -102,27 +102,3 @@
     padding: 0 8px;
     font-weight: 300;
 }
-
-/* Mobile: stack vertically */
-@media (max-width: 520px) {
-    .main .profile {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 24px;
-        padding: 40px 0 32px;
-    }
-
-    .profile img {
-        width: 110px;
-        height: 110px;
-    }
-
-    .social-icons {
-        justify-content: center;
-    }
-
-    .buttons {
-        justify-content: center;
-    }
-}
