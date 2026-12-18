@@ -10,14 +10,9 @@
 
 ## Peer-reviewed Publications
 
-Schipper, R., **Kelly, M.**, Marcarelli, A. (2026). [Drivers of metabolism and decomposition in forested Lake Superior tributary streams](https://doi.org/10.1007/s10750-025-05913-2). *Hydrobiologia*.
-  * [PDF](Schipper-2026.pdf)
-  * [Dataset on EDI](https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873)
+Schipper, R., **Kelly, M.**, Marcarelli, A. (2026). [Drivers of metabolism and decomposition in forested Lake Superior tributary streams](https://doi.org/10.1007/s10750-025-05913-2). *Hydrobiologia*. [PDF available here.](Schipper-2026.pdf) [Dataset on EDI.](https://doi.org/10.6073/pasta/dfc8a2319bf8b8a6269bfd94895df873)
 
-**Kelly, M.**, Bigcraft, I., Paresh Kokate, P., Brown, L., Kane, E., Techtmann, S., Vick-Majors, T., Marcarelli, A. (2025). [Incubation assay metrics describe different aspects of dissolved carbon degradation](https://doi.org/10.1002/lom3.10712). *Limnology and Oceanography Methods*. 
-  * [PDF](Kelly-2025.pdf)
-  * [Dataset on EDI](https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6)
-  * [Analysis code on GitHub](https://github.com/michelleckelly/DOM-degradation)
+**Kelly, M.**, Bigcraft, I., Paresh Kokate, P., Brown, L., Kane, E., Techtmann, S., Vick-Majors, T., Marcarelli, A. (2025). [Incubation assay metrics describe different aspects of dissolved carbon degradation](https://doi.org/10.1002/lom3.10712). *Limnology and Oceanography Methods*. [PDF available here](Kelly-2025.pdf). [Dataset on EDI](https://doi.org/10.6073/pasta/6a2a9759fea51e486586a4fbaa587cd6). [Analysis code on GitHub](https://github.com/michelleckelly/DOM-degradation).
 
 Tassone, S., **Kelly, M.**, Beidler, O., Pace, M., Marcarelli, A. (2025). [Impacts of Riverine Heatwaves on Rates of Ecosystem Metabolism in the United States](https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lol2.70014). Limnology and Oceanography Letters.
   * [PDF](Tassone-2025.pdf)
