@@ -1,10 +1,9 @@
-/* Style header */
+/* Style header based on lucaswarwar.github.io  */
 
 .header {
+    background: var(--theme);
     border-bottom: 1px solid var(--border);
 }
-
-/* Navigation */
 
 .nav {
     display: flex;
@@ -12,8 +11,9 @@
     justify-content: space-between;
     margin-inline-start: auto;
     margin-inline-end: auto;
+    max-width: calc(var(--nav-width) + var(--gap) * 2);
+    padding: 0 var(--gap);
     line-height: var(--header-height);
-    background: var(--code-bg);
 }
 
 .nav a {
@@ -23,34 +23,43 @@
 .logo,
 #menu {
     display: flex;
-    margin: auto var(--gap);
+    margin: auto 0;
 }
-
-/* Website logo */
 
 .logo {
     flex-wrap: inherit;
 }
 
 .logo a {
-    font-size: var(--header-size);
-    font-weight: normal;
+    font-size: var(--headersize);
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+    letter-spacing: 0.01em;
 }
 
-.logo a img, .logo a svg {
+.logo a:hover {
+    color: var(--accent);
+}
+
+.logo a img,
+.logo a svg {
     display: inline;
     vertical-align: middle;
     pointer-events: none;
     transform: translate(0, -10%);
-    border-radius: 6px;
+    border-radius: 4px;
     margin-inline-end: 8px;
 }
 
-/* Theme toggle */
-
 button#theme-toggle {
-    font-size: 20px;
+    font-size: 18px;
     margin: auto 4px;
+    color: var(--secondary);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
 }
 
 body.dark #moon {
@@ -62,26 +71,34 @@ body:not(.dark) #sun {
     display: none;
 }
 
-/* Navigation menu */
-
 #menu {
     list-style: none;
     word-break: keep-all;
     overflow-x: auto;
     white-space: nowrap;
+    gap: var(--gap);
 }
 
 #menu li + li {
-    margin-inline-start: var(--gap);
+    margin-inline-start: 0;
 }
 
 #menu a {
-    font-size: var(--header-size);
+    font-size: var(--headersize);
     font-weight: 400;
+    color: var(--secondary);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+#menu a:hover {
+    color: var(--primary);
 }
 
 #menu .active {
-    border-bottom: 2px solid var(--darkcolor);
+    color: var(--primary);
+    font-weight: 500;
+    border-bottom: none;
 }
 
 .lang-switch li,
@@ -98,8 +115,9 @@ body:not(.dark) #sun {
 
 .lang-switch a {
     margin: auto 3px;
-    font-size: 16px;
-    font-weight: 500;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--secondary);
 }
 
 .logo-switches {
