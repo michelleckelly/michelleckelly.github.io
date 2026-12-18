@@ -43,14 +43,14 @@
     align-self: stretch;
     height: 1px;
     margin: 4px 0;
-    background: var(--border);
+    background: var(--theme);
     border: 0;
 }
 
 /* Social icons — compact row */
 .social-icons {
-    padding: 10px;
-    margin: 6px 12px 6px 0px;
+    padding: 30px;
+    margin: 6px 12px 6px 12px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
