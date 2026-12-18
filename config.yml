@@ -54,8 +54,8 @@ params:
     math: true
     profileMode:
           enabled: true
-          title: Dr. Michelle Catherine Kelly
-          subtitle: "I am an aquatic biogeochemist and ecosystem ecologist with a background in data science and engineering. I research nitrogen, carbon, and phosphorus cycling in rivers, lakes, estuaries, and coastal habitats, and I'm currently working with Wally Fulweiler as a Postdoctoral Associate in the Earth & Environment Department at Boston University."
+          title: Michelle Catherine Kelly, PhD
+          subtitle: "I'm a biogeochemist and ecosystem ecologist with a background in data science and engineering. I study nutrient, carbon, and oxygen cycling in aquatic ecosystems, and I'm currently working with [Wally Fulweiler](https://www.fulweilerlab.com/) as a Postdoctoral Associate in the [Earth & Environment Department](https://www.bu.edu/earth/) at [Boston University](https://www.bu.edu/)."
           imageUrl: IMG_E0780_git.png
           imageWidth: 160
           imageHeight: 160
