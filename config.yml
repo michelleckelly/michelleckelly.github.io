@@ -54,7 +54,7 @@ params:
     profileMode:
           enabled: true
           title: Michelle Catherine Kelly, PhD
-          subtitle: "I'm a biogeochemist and ecosystem ecologist with a background in data science and engineering. I study nutrient, carbon, and oxygen cycling in aquatic ecosystems, and I'm currently working with [Wally Fulweiler](https://www.fulweilerlab.com/) as a Postdoctoral Associate in the [Earth & Environment](https://www.bu.edu/earth/) at [Boston University](https://www.bu.edu/)."
+          subtitle: "I'm a biogeochemist and ecosystem ecologist with a background in data science and engineering. I study nutrient, carbon, and oxygen cycling in aquatic ecosystems, and I'm currently working with <a href="https://www.fulweilerlab.com/">Wally Fulweiler</a> as a Postdoctoral Associate in [Earth & Environment](https://www.bu.edu/earth/) at [Boston University](https://www.bu.edu/)."
           imageUrl: IMG_E0780_git.png
           imageWidth: 160
           imageHeight: 160
