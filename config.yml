@@ -24,19 +24,15 @@ menu:
         - name: About Me
           url: about-me/
           weight: 5
-        - name: Datasets
-          url: data/
-          weight: 6
         - name: Software
           url: software/
-          weight: 7
+          weight: 6
         - name: CV
           url: Kelly_Michelle_CV_github.pdf
           weight: 3
 
 params:
     description: "This website hosts Michelle Catherine Kelly's research papers, data, curriculum vitae, and contact information."
-    author: Michelle Catherine Kelly
     # googleAnalyticsID: G-XXXXX
     DateFormat: January 2006
     defaultTheme: light
