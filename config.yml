@@ -33,7 +33,7 @@ menu:
 
 params:
     description: "This website hosts Michelle Catherine Kelly's research papers, data, curriculum vitae, and contact information."
-    Author: "Michelle Catherine Kelly"
+    Author: " "
     # googleAnalyticsID: G-XXXXX
     DateFormat: January 2006
     defaultTheme: light
