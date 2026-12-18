@@ -1,26 +1,28 @@
 /* Edited profile page based on lucaswarwar.github.io */
+/* Page layout */
+
+.buttons,
 .main .profile {
     display: flex;
-    flex-direction: row;
-    align-items: flex-start;
-    gap: 40px;
-    padding: 56px 0 48px;
-    font-size: var(--homesize);
-    line-height: var(--lineheight);
+    justify-content: left;
 }
-
-.profile img {
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
-    flex-shrink: 0;
-    object-fit: cover;
+.main .profile {
+    align-items: center;
+    max-width: 600px;
+    min-height: calc(100vh - var(--footer-height) - (var(--gap) * 2));
+    font-size: var(--entry-size);
+    line-height: var(--line-height);
+    padding: var(--gap);
 }
 
 .profile .profile_inner {
-    flex: 1;
-    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
 }
+
+/* Profile name */
 
 .profile .profile_inner h1 {
     font-size: 26px;
@@ -49,8 +51,8 @@
 
 /* Social icons — compact row */
 .social-icons {
-    padding: 30px;
-    margin: 6px 12px 6px 12px;
+    padding: 10px 8px;
+    margin: 6px 12px 6px 0px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -93,7 +95,7 @@
 }
 
 .button-inner {
-    padding: 0;
+    padding: 0 8px;
     font-size: var(--homesize);
     color: var(--accent);
     font-weight: 500;
