@@ -12,21 +12,21 @@ taxonomies:
 
 menu:
     main:
-        - name: Books
-          url: books/
-          weight: 5 
         - name: Papers
           url: papers/
-          weight: 2
-        - name: Courses
-          url: courses/
-          weight: 3
+          weight: 1
         - name: Data
           url: data/
-          weight: 4 
-        - name: Blog
-          url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
-          weight: 6
+          weight: 2
+        - name: Software
+          url: software/
+          weight: 3
+        - name: News
+          url: news/
+          weight: 4
+        - name: Extra
+          url: extra/
+          weight: 5
 
 params:
     description: "This website hosts Michelle Catherine Kelly's research papers, data, curriculum vitae, and contact information."
@@ -55,7 +55,7 @@ params:
     profileMode:
           enabled: true
           title: Michelle Catherine Kelly, PhD
-          subtitle: "I'm a biogeochemist and ecosystem ecologist with a background in data science and engineering. I study nutrient, carbon, and oxygen cycling in aquatic ecosystems, and I'm currently working with [Wally Fulweiler](https://www.fulweilerlab.com/) as a Postdoctoral Associate in the [Earth & Environment Department](https://www.bu.edu/earth/) at [Boston University](https://www.bu.edu/)."
+          subtitle: "I'm a biogeochemist and ecosystem ecologist with a background in data science and engineering. I study nutrient, carbon, and oxygen cycling in aquatic ecosystems, and I'm currently working with [Wally Fulweiler](https://www.fulweilerlab.com/) as a Postdoctoral Associate in the [Earth & Environment](https://www.bu.edu/earth/) at [Boston University](https://www.bu.edu/)."
           imageUrl: IMG_E0780_git.png
           imageWidth: 160
           imageHeight: 160
